@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="wapp">
+
+
+            <div class="input">
+                <input type="text" id="input" placeholder="Enter your city name">
+                <button id="sbutt"><img src="search.webp" id="butt" alt="Search it!"></button>
+            </div>
+
+            <div >
+                <p class="error">No Data Found</p>
+            </div>
+
+
+          <div class="daata">
+              <div class="imtemp">
+                <img src="scloud.webp" alt="Cloudy" class="cimage">
+                <div class="temp">
+                    <h1 id="tem">22°c</h1>
+                    <h2 id="city">Rewari</h2>
+                </div>
+            </div>
+
+            <div class="stats">
+
+                <div class="humidity">
+                    <img  class="im" src="hum.webp" alt="Humid">
+                    <div class="humid">
+                        <p id="per">30%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                    <div class="wind">
+                        <img class="im" src="wind.webp" alt="Wind">
+                        <div class="wspedd">
+                            <p id="speed">5.66km/h</p>
+                            <p>Wind Speed</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+          </div>
+
+
+        </div>
+    </div>
+</body>
+</html>
